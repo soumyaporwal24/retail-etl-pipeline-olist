@@ -21,7 +21,6 @@ An end-to-end **Extract → Transform → Load** pipeline that ingests the [Olis
 - [Analytical Charts](#-analytical-charts)
 - [Key Insights](#-key-insights)
 - [Data Quality Handling](#-data-quality-handling)
-- [Future Improvements](#-future-improvements)
 - [Author](#-author)
 
 ---
