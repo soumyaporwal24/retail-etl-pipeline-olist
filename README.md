@@ -411,7 +411,7 @@ The pipeline addresses these known issues in the Olist dataset:
 **Soumya Porwal**
 
 - GitHub: [soumyaporwal24](https://github.com/soumyaporwal24)
-- LinkedIn: [soumya-porwal24](www.linkedin.com/in/soumya-porwal24)
+- LinkedIn: [soumya-porwal24](https://www.linkedin.com/in/soumya-porwal24/)
 - Email: soumya.porwal04@gmail.com
 
 ---
