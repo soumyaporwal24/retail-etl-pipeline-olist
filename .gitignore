@@ -1,0 +1,43 @@
+# ==============================================================================
+# Retail ETL Pipeline — .gitignore
+# ==============================================================================
+
+# --- Raw Data (large CSVs, user must download from Kaggle) ---
+data/raw/*.csv
+data/raw/*.zip
+
+# --- Generated Outputs ---
+outputs/charts/*.png
+outputs/charts/*.jpg
+
+# --- Pipeline Logs ---
+logs/*.log
+
+# --- Environment / Secrets ---
+.env
+
+# --- Python Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# --- Virtual Environments ---
+venv/
+env/
+.venv/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Jupyter (not used, but just in case) ---
+.ipynb_checkpoints/

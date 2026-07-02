@@ -1,0 +1,23 @@
+# ==============================================================================
+# Retail ETL Pipeline — Python Dependencies
+# ==============================================================================
+# Install all dependencies: pip install -r requirements.txt
+#
+# Versions are unpinned to support the latest Python (3.14+).
+# pip will automatically resolve compatible versions.
+# ==============================================================================
+
+# --- Core Data Processing ---
+pandas                     # DataFrame operations for ETL transformations
+numpy                      # Numerical operations and array handling
+
+# --- Database Connectivity ---
+sqlalchemy                 # ORM and database engine (core abstraction layer)
+pymysql                    # MySQL driver for SQLAlchemy (pure Python)
+mysql-connector-python     # Official MySQL connector (used for raw SQL execution)
+
+# --- Data Visualization ---
+matplotlib                 # Chart generation for analytics layer
+
+# --- Configuration ---
+python-dotenv              # Load environment variables from .env file
