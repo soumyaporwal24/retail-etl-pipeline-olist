@@ -408,12 +408,11 @@ The pipeline addresses these known issues in the Olist dataset:
 
 ## 👤 Author
 
-**Your Name**
-B.Tech Computer Engineering — Final Year
+**Soumya Porwal**
 
-- GitHub: [@your_username](https://github.com/your_username)
-- LinkedIn: [Your Name](https://linkedin.com/in/your_profile)
-- Email: your.email@example.com
+- GitHub: [soumyaporwal24](https://github.com/soumyaporwal24)
+- LinkedIn: [soumya-porwal24](www.linkedin.com/in/soumya-porwal24)
+- Email: soumya.porwal04@gmail.com
 
 ---
 
