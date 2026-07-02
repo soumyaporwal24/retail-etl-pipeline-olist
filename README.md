@@ -394,18 +394,6 @@ The pipeline addresses these known issues in the Olist dataset:
 
 ---
 
-## 🔮 Future Improvements
-
-- [ ] Add **Apache Airflow** DAGs for scheduled pipeline runs
-- [ ] Implement **Slowly Changing Dimensions** (SCD Type 2) for customer/seller updates
-- [ ] Add **RFM segmentation** (Recency, Frequency, Monetary) for customer analysis
-- [ ] Build an interactive **Streamlit dashboard** on top of the MySQL schema
-- [ ] Add **unit tests** with pytest for each ETL stage
-- [ ] Implement **incremental loading** (append new data without full reload)
-- [ ] Add **data profiling** reports using ydata-profiling
-
----
-
 ## 👤 Author
 
 **Soumya Porwal**
